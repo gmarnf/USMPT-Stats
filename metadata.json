@@ -1,0 +1,5 @@
+{
+  "name": "TEST - ClubStats Pro",
+  "description": "A comprehensive dashboard for managing and analyzing basketball club statistics. It provides tools for tracking team performance, game schedules, player stats, and user roles, with AI-powered insights to drive decision-making.",
+  "requestFramePermissions": []
+}
